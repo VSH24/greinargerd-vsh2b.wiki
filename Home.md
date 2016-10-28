@@ -9,5 +9,5 @@
  <ul>
    <li><a href="http://learn.shayhowe.com/html-css/organizing-data-with-tables/">Töflur</a></li>
    <li><a href="http://learn.shayhowe.com/html-css/building-forms/">Form</a></li>
-   <li>HTML5 validation</li>
+   <li><a href="https://github.com/VSH24/HTMLFormValidation">HTML5 validation</a></li>
  </ul>
