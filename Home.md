@@ -5,3 +5,9 @@
    <li>Github: greinargerð</li>
    <li>Github: vinnugögn ss. sass kóði</li>
  </ul>
+## Bjargir: 
+ <ul>
+   <li><a href="http://learn.shayhowe.com/html-css/organizing-data-with-tables/">Töflur</a></li>
+   <li><a href="http://learn.shayhowe.com/html-css/building-forms/">Form</a></li>
+   <li>HTML5 validation</li>
+ </ul>
